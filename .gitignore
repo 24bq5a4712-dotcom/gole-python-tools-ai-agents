@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.coverage
+htmlcov/
+.pytest_cache/
+node_modules/
+.github/modernize/.runtime/
+.vscode/
+*.pyc
